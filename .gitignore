@@ -1,0 +1,8 @@
+EPPlus/
+
+**/bin/
+**/obj/
+
+*.xlsx
+*.user
+*.suo
